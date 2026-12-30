@@ -14,7 +14,7 @@
 
 Send SMS, check your balance, validate numbers and list Sender IDs from your terminal, scripts and CI pipelines, through kwtSMS, the Kuwaiti SMS gateway. Free, one binary, no runtime. The command is `kwtsms-cli`.
 
-kwtSMS delivers to Zain, Ooredoo, stc and Virgin in Kuwait and to more than 200 countries, with your own Sender ID, free API testing and credits that do not expire.
+kwtSMS delivers to Zain, Ooredoo, STC and Virgin in Kuwait and to more than 200 countries, with your own Sender ID, free API testing and credits that do not expire.
 
 Designed for developers, DevOps engineers, and AI agents that need to integrate SMS delivery into scripts, pipelines, and automation without writing custom code.
 
